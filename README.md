@@ -1,8 +1,11 @@
-# 梵净山 · 红云金顶与老金顶
+# 梵净山 · 红云金顶与老金顶 ｜ Mount Fanjing
 
-[在线游览](https://ironadd.github.io/fanjingshan-3d/) · [下载 Blender、GLB 与渲染图](https://github.com/ironadd/fanjingshan-3d/releases/latest/download/fanjingshan-3d-models.zip) · [更多山岳](https://ironadd.github.io/)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/fanjingshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/fanjingshan-3d/releases/latest/download/fanjingshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![从北侧望向红云金顶，释迦殿与弥勒殿隔天桥相望](docs/preview.jpg)
+走过红云金顶双殿间的天桥，沿山脊寻蘑菇石。<br>
+[Stand on the bridge](https://ironadd.github.io/fanjingshan-3d/#bridge) between the two temples of Red Clouds Golden Summit. Switch to the ridge to see the stacked layers of Mushroom Stone up close.
+
+[![从北侧望向红云金顶，释迦殿与弥勒殿隔天桥相望](docs/preview.jpg)](https://ironadd.github.io/fanjingshan-3d/)
 
 从 [天桥](https://ironadd.github.io/fanjingshan-3d/#bridge) 看弥勒殿的木格门，或到 [金顶南侧](https://ironadd.github.io/fanjingshan-3d/#south) 找沿岩壁转折的石阶。顺着承恩寺后的山脊走，经过 [万卷书](https://ironadd.github.io/fanjingshan-3d/#books) 和 [蘑菇石](https://ironadd.github.io/fanjingshan-3d/#mushroom)，可以继续攀登老金顶。
 
@@ -42,3 +45,21 @@ blender -b --factory-startup -P tools/blender_scene.py -- --glb exports/fanjings
 [保护区生态旅游规划](https://whc.unesco.org/document/166136#page=220) 提供景点与地貌描述。[铜仁网组图](https://www.tongren.gov.cn/2025/0920/339384.shtml) 和 [红云金顶实景](https://commons.wikimedia.org/wiki/File:Buddhist_temple_on_Red_Clouds_Golden_Summit,_Mount_Fanjing,_31_March_2020a.jpg) 用于比对山势、蘑菇石轮廓、屋面及栏杆。参考照片未打包进项目。
 
 原创代码和自制造型采用 [MIT](LICENSE)。Three.js 许可见 [THREE-LICENSE.txt](public/THREE-LICENSE.txt)。Copernicus DEM GLO-30 数据及衍生地形适用其[数据许可和署名要求](public/DATA.txt)，再分发时请一并保留说明。
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/tianmenshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/tianmenshan.webp" alt="天门山 · Tianmen Mountain"><br><strong>天门山</strong><br><sub>Tianmen Mountain</sub></a><br><a href="https://github.com/ironadd/tianmenshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/sanqingshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/sanqingshan.webp" alt="三清山 · Mount Sanqing"><br><strong>三清山</strong><br><sub>Mount Sanqing</sub></a><br><a href="https://github.com/ironadd/sanqingshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/zhangjiajie-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/zhangjiajie.webp" alt="张家界 · Zhangjiajie"><br><strong>张家界</strong><br><sub>Zhangjiajie</sub></a><br><a href="https://github.com/ironadd/zhangjiajie-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
